@@ -8,8 +8,9 @@ Hardware:
 *   USB thumb drive 8GB or larger
 *   1 Li-ion or Lipo cell phone recharge battery 10,000 mAh or better supporting 2.1 Amps at 5v
 *   4 port micro usb hub (*The dongles are wide so a side by side configuration won't work well.  A squid usb hub would work better.)
+
 Optional:
- *  Raspberry Pi heatsink(s)
+*  Raspberry Pi heatsink(s)
 *   Raspberry Pi Compatible Real time clock (DS1307 or better)
 *   High Gain antenna for RTL SDR
 *   High Gain antenna for Wifi
