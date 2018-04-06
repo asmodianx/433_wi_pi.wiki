@@ -1,7 +1,8 @@
 Real time clock
 [Adafruit DS1307 RTC](https://www.adafruit.com/product/3296)
 
-*(subject to time drift but moot because we have GPS disiplined time service running.  This is for initial boot so we dont get time skew)
+*(subject to time drift but moot because we have GPS disciplined time service running.
+This is for initial boot so we dont get time skew)
 
 install :
 
