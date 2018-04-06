@@ -6,6 +6,7 @@ add:
 Add momentary button leads to pin's 9 and 11
 
 pico /usr/local/bin/button.py
+
         #!/usr/bin/python
         import RPi.GPIO as GPIO
         GPIO.setmode(GPIO.BCM)
@@ -18,6 +19,7 @@ pico /usr/local/bin/button.py
         GPIO.cleanup()
         
 pico /usr/local/bin/record_shutdown.sh
+
         #!/bin/bash
         BUTTON=`/usr/local/bin/button.py`
         if [ -f /tmp/shutdown ]; then
