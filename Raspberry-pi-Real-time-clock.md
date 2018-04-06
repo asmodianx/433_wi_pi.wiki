@@ -30,8 +30,11 @@ sudo apt-get -y remove fake-hwclock
 sudo update-rc.d -f fake-hwclock remove
 
 Run sudo nano /lib/udev/hwclock-set and comment out these three lines:
+
    #if [ -e /run/systemd/system ] ; then 
+
    #exit 0
+
    #fi
 
 check hw time
