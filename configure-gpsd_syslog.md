@@ -1,4 +1,4 @@
-gpsd_syslog.py (see github file)
+[gpsd_syslog.py](https://github.com/asmodianx/433_wi_pi/blob/master/scripts/python/gpsd_syslog.py)
 
 pico /etc/systemd/system/gpsd_syslog.service
         [Unit]
