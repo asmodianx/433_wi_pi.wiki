@@ -30,3 +30,4 @@ pico /etc/systemd/system/kismet.service
         RestartSec=5
 
         [Install]
+         WantedBy=multi-user.target
