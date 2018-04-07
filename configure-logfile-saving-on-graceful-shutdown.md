@@ -39,3 +39,9 @@ pico /usr/local/bin/record_shutdown.sh
                         echo "Button is $BUTTON, Not shutting down"
                 fi
         fi
+
+pico /etc/rc.local
+
+add:
+
+     rm /tmp/shutdown
