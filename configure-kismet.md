@@ -2,10 +2,13 @@ pico /etc/kismet/kismet.conf
 
 Add:
         ncsource=wlan0
+
         logprefix=/var/log/kismet
+
         syslogtype=all
 
 Change:
+
         gps=false to gps=true
 
 (kismet does not work with Raspi zero or 3 wifi)
