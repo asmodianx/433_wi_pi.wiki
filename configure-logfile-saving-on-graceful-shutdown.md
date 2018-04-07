@@ -27,9 +27,15 @@ pico /usr/local/bin/record_shutdown.sh
         else
                 touch /tmp/shutdown
                 if [ $BUTTON = "1" ]; then
+                        service kismet stop
+                        service rtl_433 stop
+                        service gpsd stop
+                        killall rtl_433
+                        killall kismet_server
                         mount /mnt
-                        rm /mnt/*.tgz
-                        /root/logs.sh
+                        rm /mnt/*.tar
+                        mount 
+                        tar -cvf /mnt/logs.tar /var/log/.
                         sync
                         umount /mnt
                         sync
