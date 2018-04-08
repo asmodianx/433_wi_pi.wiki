@@ -7,7 +7,7 @@ pico /etc/systemd/system/gpsd_syslog.service
         After=gpsd.service multi-user.target
         [Service]
         SuccessExitStatus=0 1
-        ExecStart=/usr/local/bin/gpsd_syslogd.py
+        ExecStart=/usr/local/bin/gpsd_syslog.py
         [Install]
         WantedBy=multi-user.target
 
