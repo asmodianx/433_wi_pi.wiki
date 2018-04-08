@@ -18,7 +18,7 @@ pico /etc/chrony/chrony.conf :
     
     refclock SHM 0 refid GPS precision 1e-1 offset 0.232 delay 0.2
     
-    refclock SOCK /var/run/chrony/chrony.ttyACM0.sock refid PPS
+    refclock SOCK /tmp/gpsd.sock refid PPS
 
 the SHM statement is the most effective as it sets the time and date.  The PPS keeps the clock accurate.
 However the glonas ublox gps doesnt have PPS support.  
