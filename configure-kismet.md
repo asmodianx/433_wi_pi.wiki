@@ -31,3 +31,18 @@ pico /etc/systemd/system/kismet.service
 
         [Install]
          WantedBy=multi-user.target
+
+edit network interfaces
+pico /etc/network/interfaces
+
+  auto wlan1
+
+  iface wlan1 inet manual
+
+        if-preup iwconfig wlan1 mode monitor
+
+auto wlan0
+
+iface wlan0 inet manual
+
+        if-preup iwconfig wlan1 mode monitor
