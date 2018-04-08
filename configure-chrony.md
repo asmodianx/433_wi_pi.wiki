@@ -1,21 +1,21 @@
 pico /etc/chrony/chrony.conf :
 
-  pool 2.debian.pool.ntp.org iburst
+   pool 2.debian.pool.ntp.org iburst
 
-  keyfile /etc/chrony/chrony.keys
+   keyfile /etc/chrony/chrony.keys
 
-  driftfile /var/lib/chrony/chrony.drift
+   driftfile /var/lib/chrony/chrony.drift
 
-  logdir /var/log/chrony
+   logdir /var/log/chrony
 
-  maxupdateskew 100.0
+   maxupdateskew 100.0
 
-  hwclockfile /etc/adjtime
+   hwclockfile /etc/adjtime
 
-  rtcsync
+   rtcsync
 
-  makestep 1 3
+   makestep 1 3
 
-  refclock SHM 0 refid GPS precision 1e-1 offset 0.232 delay 0.2
+   refclock SHM 0 refid GPS precision 1e-1 offset 0.232 delay 0.2
 
-  refclock SOCK /var/run/chrony/chrony.ttyACM0.sock refid PPS
+   refclock SOCK /var/run/chrony/chrony.ttyACM0.sock refid PPS
