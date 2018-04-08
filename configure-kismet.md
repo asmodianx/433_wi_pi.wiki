@@ -35,14 +35,14 @@ pico /etc/systemd/system/kismet.service
 edit network interfaces
 pico /etc/network/interfaces
 
-  auto wlan1
+        auto wlan1
 
-  iface wlan1 inet manual
+        iface wlan1 inet manual
 
         if-preup iwconfig wlan1 mode monitor
 
-auto wlan0
+        auto wlan0
 
-iface wlan0 inet manual
+        iface wlan0 inet manual
 
         if-preup iwconfig wlan1 mode monitor
