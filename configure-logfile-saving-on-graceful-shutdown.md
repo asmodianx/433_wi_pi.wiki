@@ -25,8 +25,8 @@ pico /usr/local/bin/record_shutdown.sh
         if [ -f /tmp/shutdown ]; then
                 echo "Already shutting down"
         else
-                touch /tmp/shutdown
                 if [ $BUTTON = "1" ]; then
+                        touch /tmp/shutdown
                         service kismet stop
                         service rtl_433 stop
                         service gpsd stop
